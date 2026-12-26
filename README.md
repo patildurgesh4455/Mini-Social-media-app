@@ -119,8 +119,8 @@ mini-social-app/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/patildurgesh4455/mini-social-app.git
-cd mini-social-app
+git clone https://github.com/patildurgesh4455/Mini-Social-media-app.git
+cd Mini-Social-media-app
 ```
 
 ### 2. Start the Backend
