@@ -19,6 +19,7 @@ const configuredOrigins = (process.env.CLIENT_URL || '')
 const defaultOrigins = [
   'http://localhost:5173',
   'https://minisocial-media-app-durgesh-2dda.vercel.app',
+  'https://minisocial-media-app.vercel.app',
 ];
 
 const allowedOrigins = new Set([...defaultOrigins, ...configuredOrigins]);
